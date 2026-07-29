@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>本木祐平 | Frontend Engineer, in progress.</title>
+<meta name="description" content="ナイトワークからWeb業界へ。Next.js / TypeScript / Tailwind CSS / Framer Motionに挑戦中のフロントエンドエンジニア、本木祐平のポートフォリオ。">
+<link rel="stylesheet" href="style.css">
+<style>
+  /* 横長画像が綺麗に収まるスタイルの追加・調整 */
+  .hero-banner {
+    width: 100%;
+    max-width: 1000px;
+    margin: 2rem auto 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  }
+  .hero-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+</style>
+</head>
+<body>
+
+  <!-- ヘッダー：ロゴ + CTAのみ -->
+  <header class="site-header">
+    <a href="#top" class="logo">本木祐平</a>
+    <a href="#contact" class="btn btn-coral btn-sm">相談する</a>
+  </header>
+
+  <!-- マーキー -->
+  <div class="marquee">
+    <span>NOW BUILDING&nbsp;&nbsp;•&nbsp;&nbsp;3ヶ月ごとに見直す&nbsp;&nbsp;•&nbsp;&nbsp;現場目線&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+    <span>NOW BUILDING&nbsp;&nbsp;•&nbsp;&nbsp;3ヶ月ごとに見直す&nbsp;&nbsp;•&nbsp;&nbsp;現場目線&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+  </div>
+
+  <!-- ① ヒーロー -->
+  <section id="top" class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-inner" style="flex-direction: column; text-align: center;">
+      <div class="hero-text" style="max-width: 800px; margin: 0 auto;">
+        <h1>ナイトワークからWeb業界へ、<br>挑戦中。</h1>
+        <p class="handwriting">型に嵌めない。ダメなら次を考える。</p>
+        <div class="profile-card" style="margin: 2rem auto;">
+          はじめまして。現場の課題をWeb実装で解決する、<br>
+          伴走型エンジニアの<strong>本木祐平</strong>と申します。
+        </div>
+        <div class="hero-cta" style="justify-content: center;">
+          <a href="#contact" class="btn btn-blue">無料で相談する</a>
+          <a href="#works" class="btn btn-outline">作品を見る</a>
+        </div>
+      </div>
+
+      <!-- 横長のヘッダー画像を配置 -->
+      <div class="hero-banner">
+        <img src="ポートフォリオヘッダー.jpg" alt="ポートフォリオヘッダー">
+      </div>
+    </div>
+  </section>
+
+  <!-- ② 本人について -->
+  <section id="about" class="section">
+    <p class="eyebrow">About</p>
+    <h2>本人について</h2>
+    <div class="reveal about-body">
+      <p>
+        夜職として現場に立っていた頃、日々変わるお客さんの気分やスタッフの動きを見ながら、
+        「型通り」ではやっていけないことを肌で覚えました。うまくいかない日は、原因を探して次の日にはもう次の手を試す。
+        その繰り返しが、今の「型に嵌めない。ダメなら次を考える。」というスタンスの原点です。
+      </p>
+      <p>
+        Web業界はまだ挑戦中の身ですが、キャッチアップの速さと、現場で培った人の心理を読む感覚には自信があります。
+        HTML/CSS/JavaScriptで、着実に形にしていきます。
+      </p>
+    </div>
+  </section>
+
+  <!-- ③ 作品(実績) -->
+  <section id="works" class="section">
+    <p class="eyebrow">Works</p>
+    <h2>作品</h2>
+
+    <div class="flagship-grid">
+      <a href="https://yuhei-bot.github.io/saron/" target="_blank" rel="noopener" class="reveal card flagship-card">
+        <span class="tag-mark">自主提案・試作</span>
+        <h3>in'dex hair — 顧客向けLP</h3>
+        <p>友人の美容室リニューアルを想定し、個人的に企画・試作した顧客向けサイト。お悩み診断・ギャラリー・FAQなどを実装。</p>
+        <span class="link-arrow">サイトを見る <i>↗</i></span>
+      </a>
+      <a href="https://yuhei-bot.github.io/-management-screen_calendar/" target="_blank" rel="noopener" class="reveal card flagship-card" style="transition-delay:.06s;">
+        <span class="tag-mark tag-coral">リリース前提・汎用設計</span>
+        <h3>in'dex hair — 業務管理システム</h3>
+        <p>予約カレンダー・売上・在庫・ギャラリー編集まで扱える業務管理システム。特定業種に縛られず使えるよう汎用的に設計。</p>
+        <span class="link-arrow">サイトを見る <i>↗</i></span>
+      </a>
+    </div>
+
+    <p class="sub-heading">その他の作品</p>
+    <div class="works-grid">
+      <a href="https://yuhei-bot.github.io/-map/" target="_blank" rel="noopener" class="reveal card small-card">
+        <h4>Field Pro Custom</h4>
+        <p class="small-card-tag">現場記録アプリ</p>
+      </a>
+      <a href="#" target="_blank" rel="noopener" class="reveal card small-card" style="transition-delay:.04s;">
+        <h4>Zaisan</h4>
+        <p class="small-card-tag">企画・プロトタイピング</p>
+      </a>
+      <a href="https://yuhei-bot.github.io/kuizu/" target="_blank" rel="noopener" class="reveal card small-card" style="transition-delay:.08s;">
+        <h4>あてっこクイズ</h4>
+        <p class="small-card-tag">コーディング実装力</p>
+      </a>
+      <a href="https://yuhei-bot.github.io/bulletin-board/" target="_blank" rel="noopener" class="reveal card small-card" style="transition-delay:.12s;">
+        <h4>index logic</h4>
+        <p class="small-card-tag">世界観・表現力</p>
+      </a>
+      <a href="https://yuhei-bot.github.io/cin-ma/" target="_blank" rel="noopener" class="reveal card small-card" style="transition-delay:.16s;">
+        <h4>cin-ma</h4>
+        <p class="small-card-tag">API実装力・映画UI</p>
+      </a>
+      <div class="reveal card small-card" style="transition-delay:.2s;">
+        <h4>動画制作</h4>
+        <p class="small-card-tag">SNS動画コンテンツ</p>
+      </div>
+    </div>
+
+    <p class="sub-heading">バナー制作(全30枚)</p>
+    <div class="banner-slider">
+      <div class="banner-track" id="bannerTrack">
+        <div class="banner-item">バナー01</div>
+        <div class="banner-item">バナー02</div>
+        <div class="banner-item">バナー03</div>
+        <div class="banner-item">バナー04</div>
+        <div class="banner-item">バナー05</div>
+        <div class="banner-item">バナー06</div>
+        <div class="banner-item">バナー07</div>
+        <div class="banner-item">バナー08</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ 進め方 -->
+  <section id="process" class="section">
+    <p class="eyebrow">Process</p>
+    <h2>進め方</h2>
+    <div class="process-flow">
+      <div class="reveal process-step">
+        <span class="step-num">01</span>
+        <h4>まず動かす</h4>
+        <p>正解を決めつけず、まずは形にして動かしてみます。</p>
+      </div>
+      <div class="reveal process-step" style="transition-delay:.08s;">
+        <span class="step-num">02</span>
+        <h4>3ヶ月見る</h4>
+        <p>3ヶ月を目安に、良かった所・合わなかった所を一緒に確認します。</p>
+      </div>
+      <div class="reveal process-step" style="transition-delay:.16s;">
+        <span class="step-num">03</span>
+        <h4>次を決める</h4>
+        <p>良い所は伸ばし、合わない所は次の案に切り替えます。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ 提供できること -->
+  <section id="services" class="section">
+    <p class="eyebrow">Services</p>
+    <h2>提供できること</h2>
+    <div class="services-grid">
+      <div class="reveal card service-card">
+        <h4>LP / Web制作</h4>
+        <p>HTML / CSS / JavaScriptでのLP・Webサイト制作</p>
+      </div>
+      <div class="reveal card service-card" style="transition-delay:.04s;">
+        <h4>バナー制作</h4>
+        <p>意図を汲んだデザインでのバナー制作</p>
+      </div>
+      <div class="reveal card service-card" style="transition-delay:.08s;">
+        <h4>Webアプリ制作</h4>
+        <p>現場で使うための業務アプリの設計・実装</p>
+      </div>
+      <div class="reveal card service-card" style="transition-delay:.12s;">
+        <h4>SNS動画制作</h4>
+        <p>SNSを活かした動画制作</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ 価格・稼働 -->
+  <section id="pricing" class="section">
+    <p class="eyebrow">Price</p>
+    <h2>価格・稼働</h2>
+    <div class="reveal pricing-card">
+      <p>実務経験を積んでいる今だからこそ、相談しやすい価格で対応しています。稼働時間・料金の目安はお気軽にご相談ください。</p>
+    </div>
+  </section>
+
+  <!-- ⑦ CTA -->
+  <section id="contact" class="section cta-section">
+    <div class="cta-box">
+      <h2>まずはメッセージから。</h2>
+      <p>サイト制作・UI実装のご相談、お気軽にどうぞ。</p>
+      <a href="#" class="btn btn-coral">メッセージを送る</a>
+      <p class="cta-note">※ リンク先は、ご自身のLancersプロフィールURLに差し替えてください</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <span>本木祐平</span><span>&copy; 2026</span>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="トップに戻る">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
